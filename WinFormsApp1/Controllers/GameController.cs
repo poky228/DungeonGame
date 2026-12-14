@@ -40,10 +40,10 @@ namespace DungeonGame.Controllers
             if (_model.IsGameOver || _model.IsVictory) 
                 return;
 
-                if (eventArgs.KeyCode == Keys.Escape) 
-                { 
-                    _model.SwitchPause(); 
-                }
+            if (eventArgs.KeyCode == Keys.Escape) 
+            { 
+                _model.SwitchPause(); 
+            }
         }
 
         public void OnKeyUp(object? sender, KeyEventArgs eventArgs)

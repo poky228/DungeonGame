@@ -15,7 +15,7 @@
 
         protected Character(float x, float y, int width, int height, int health, int damage)
         {
-                        X = x;
+            X = x;
             Y = y;
             Width = width;
             Height = height;

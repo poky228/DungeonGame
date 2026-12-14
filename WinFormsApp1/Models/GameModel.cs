@@ -1,6 +1,4 @@
-﻿using System.Xml.Serialization;
-
-namespace DungeonGame.Models
+﻿namespace DungeonGame.Models
 {
     public class GameModel
     {
